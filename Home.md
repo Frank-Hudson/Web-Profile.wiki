@@ -6,14 +6,23 @@ Welcome to the [GitHub](https://github.com/) wiki for my [Web Profile](https://g
 
 ## Contents
 
-- [[Introduction|Home#introduction]]
-- [[Code Entities|Home#code-entities]]
+- [[Introduction | Home#introduction]]
+- [[HTML External Modules | Home#html-external-modules]]
+- [[Code Entities | Home#code-entities]]
 
 ---
 
 ## Introduction
 
 This site is my third proper site, and is meant as a means to promote myself to any employers or other interviewers by demonstrating my knowledge, skills, achievements and interests.
+
+---
+
+## HTML External Modules
+
+[[Scripts]]
+
+[[Styles]]
 
 ---
 
