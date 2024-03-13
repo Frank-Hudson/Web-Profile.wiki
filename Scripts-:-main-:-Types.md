@@ -1,6 +1,8 @@
 # Web Profile : Scripts : main : Types
 
-[[&larr; Back | Scripts : main]]
+[[&larr; Back (Scripts : main) | Scripts : main]]
+
+[[&larr; Back (Code Entities : Types) | Code Entities : Types]]
 
 ---
 
@@ -14,4 +16,6 @@ class <TypeNameHere> {
 
 ---
 
-[[&larr; Back | Scripts : main]]
+[[&larr; Back (Scripts : main) | Scripts : main]]
+
+[[&larr; Back (Code Entities : Types) | Code Entities : Types]]
