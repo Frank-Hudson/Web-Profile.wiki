@@ -1,6 +1,6 @@
 # Web Profile : Code Entities : Types
 
-[[&larr; Back Home|Home]]
+[[&larr; Back|Code Entities]]
 
 ---
 
@@ -14,4 +14,4 @@ This page is all about data types, specifically the ones I created in this proje
 
 ---
 
-[[&larr; Back Home|Home]]
+[[&larr; Back|Code Entities]]
