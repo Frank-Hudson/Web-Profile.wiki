@@ -2,6 +2,6 @@
 
 ---
 
-- [[Constants]]
-- [[Functions]]
-- [[Types]]
+- [[Constants | Code Entities : Constants]]
+- [[Functions | Code Entities : Functions]]
+- [[Types | Code Entities : Types]]
