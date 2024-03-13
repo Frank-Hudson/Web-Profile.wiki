@@ -1,4 +1,4 @@
-# Web Profile : Types
+# Web Profile : Code Entities : Types
 
 [[&larr; Back Home|Home]]
 
