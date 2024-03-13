@@ -1,6 +1,6 @@
 # Web Profile : Scripts : main
 
-[[&larr; Back Home|Home]]
+[[&larr; Back | Scripts]]
 
 ---
 
@@ -16,4 +16,4 @@ This is the main script for the site.
 
 ---
 
-[[&larr; Back Home|Home]]
+[[&larr; Back | Scripts]]
